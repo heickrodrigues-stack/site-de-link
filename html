@@ -1,94 +1,42 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meus Links</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
-
-        body {
-            background-color: #0f172a;
-            color: #ffffff;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
-            padding: 20px;
-        }
-
-        .container {
-            width: 100%;
-            max-width: 480px;
-            text-align: center;
-        }
-
-        .profile-img {
-            width: 100px;
-            height: 100px;
-            border-radius: 50%;
-            margin-bottom: 16px;
-            border: 3px solid #38bdf8;
-            object-fit: cover;
-        }
-
-        h1 {
-            font-size: 1.5rem;
-            margin-bottom: 8px;
-        }
-
-        p {
-            color: #94a3b8;
-            font-size: 0.95rem;
-            margin-bottom: 24px;
-        }
-
-        .links-container {
-            display: flex;
-            flex-direction: column;
-            gap: 16px;
-        }
-
-        .link-card {
-            display: block;
-            background-color: #1e293b;
-            color: #ffffff;
-            text-decoration: none;
-            padding: 16px 20px;
-            border-radius: 12px;
-            font-weight: 600;
-            border: 1px solid #334155;
-            transition: all 0.2s ease-in-out;
-        }
-
-        .link-card:hover {
-            background-color: #38bdf8;
-            color: #0f172a;
-            transform: translateY(-2px);
-        }
-    </style>
+    <title>Meus Links Importantes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
 
+    <div class="background-glow"></div>
+
     <div class="container">
-        <img src="https://via.placeholder.com/100" alt="Foto de Perfil" class="profile-img">
+        <header class="profile">
+            <div class="avatar-container">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=300&auto=format&fit=crop&q=80" alt="Foto de Perfil" class="profile-img">
+            </div>
+            <h1>Seu Nome / Marca</h1>
+            <p class="bio">Desenvolvedor & Criador de Conteúdo</p>
+        </header>
 
-        <h1>Seu Nome ou Marca</h1>
-        <p>Confira meus principais links e redes abaixo:</p>
+        <section class="add-link-card">
+            <h2><i class="fa-solid fa-plus-circle"></i> Adicionar Novo Link</h2>
+            <form id="link-form">
+                <div class="input-group">
+                    <input type="text" id="input-titulo" placeholder="Título do Site (ex: Meu Blog)" required>
+                </div>
+                <div class="input-group">
+                    <input type="url" id="input-url" placeholder="URL do Site (ex: https://...)" required>
+                </div>
+                <button type="submit" class="btn-add">Adicionar à Lista</button>
+            </form>
+        </section>
 
-        <div class="links-container">
-            <a href="https://www.google.com" target="_blank" class="link-card">🌐 Meu Website Principal</a>
-            <a href="https://www.instagram.com" target="_blank" class="link-card">📸 Meu Instagram</a>
-            <a href="https://www.youtube.com" target="_blank" class="link-card">🎥 Canal no YouTube</a>
-            <a href="https://www.github.com" target="_blank" class="link-card">💻 Perfil no GitHub</a>
-        </div>
+        <main id="links-container" class="links-container">
+            </main>
     </div>
 
+    <script src="script.js"></script>
 </body>
 </html>
